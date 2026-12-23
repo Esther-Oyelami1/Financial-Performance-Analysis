@@ -38,4 +38,4 @@ This project examines changes in financial performance over time, including reve
 Download the `.pbix` file and open it using Microsoft Power BI Desktop to interact with the report.
 
 ---
-**Author:** [Your Name]
+**Author:** [Esther Oyelami]
